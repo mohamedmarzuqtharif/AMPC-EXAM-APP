@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --primary: #2563eb;
+  --text: #0f172a;
+  --border: #e2e8f0;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body.light {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --primary: #2563eb;
+  --text: #0f172a;
+  --border: #e2e8f0;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --primary: #60a5fa;
+  --text: #f1f5f9;
+  --border: #334155;
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.card {
+  background: var(--card);
+}
+
+body.dark .card {
+  background: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+}
